@@ -6,3 +6,4 @@
 # foreach (var item in items) Console.WriteLine($"{item.Title}: {item.LoanDays} days");   Polymorphism: The loop gets different LoanDays values depending on the item type.
 
 # public abstract int LoanDays { get; }    Abstract: LoanDays is declared without code, so each item class must define it.
+practice line 
