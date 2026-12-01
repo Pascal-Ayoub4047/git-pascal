@@ -1,8 +1,8 @@
 # git-pascal
-# public string Title { get; } = title;        Encapsulation: LibraryItem keeps the variable title read-only "get" so callers can read it without changing it directly.
+# public string Title { get; } = title;        Encapsulation: The title variable can be read but cannot be changed directly.
 
-# public class Dvd(string title) : LibraryItem(title)        inheritance: All these classes extend LibraryItem to reuse the variable title.
+# public class Dvd(string title) : LibraryItem(title)        inheritance: The Dvd class inherits from LibraryItem, so it automatically gets the title variable instead of rewriting the same code.
 
-# foreach (var item in items) Console.WriteLine($"{item.Title}: {item.LoanDays} days");   Polymorphism: The loop reads LoanDays through LibraryItem and gets 14, 7, or 3                                                                                                          based on each item's runtime type without changing the loop.
+# foreach (var item in items) Console.WriteLine($"{item.Title}: {item.LoanDays} days");   Polymorphism: The loop gets different LoanDays values depending on the item type.
 
-# public abstract int LoanDays { get; }    Abstract: is abstract and declares LoanDays as an abstract contract without implementing how each item calculates it.
+# public abstract int LoanDays { get; }    Abstract: LoanDays is declared without code, so each item class must define it.
